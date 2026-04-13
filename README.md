@@ -1,0 +1,2 @@
+# pizdesjala
+pizdes nx
